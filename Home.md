@@ -2,4 +2,4 @@
 
 I'm mostly using this page to keep track of my todo list and other stuff.
 
-**[Todo List](/about/)**
+**[Todo List](/todo-list/)**
