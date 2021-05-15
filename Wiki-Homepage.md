@@ -21,4 +21,3 @@ I'm mostly using this page to keep track of my todo list and other stuff.
 ## Changes to make to art styles
 
 * Make deep sea category work properly to declutter the sea category
-* Organize the bridge sprites properly and revisit the logic for those
