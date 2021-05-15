@@ -20,4 +20,4 @@ I'm mostly using this page to keep track of my todo list and other stuff.
 
 ## Changes to make to art styles
 
-* Make deep sea category work properly to declutter the sea category
+* Delete deep sea category and roll it into sea
