@@ -21,3 +21,12 @@ I'm mostly using this page to keep track of my todo list and other stuff.
 ## Changes to make to art styles
 
 * Delete deep sea category and roll it into sea ✅
+
+# CHANGELIST
+
+* New art style: Parchment (credit to Isitaris)
+* Clean up connection generation algorithms
+* Exposed several art generation parameters to custom art styles
+* Slightly reduced province size randomness in default art style
+* Fixed "place at least one" option for map art behaving incorrectly
+* Added more shaders for texture-based materials
