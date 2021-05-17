@@ -31,4 +31,3 @@ I'm mostly using this page to keep track of my todo list and other stuff.
 * Fixed "place at least one" option for map art behaving incorrectly
 * Added more shaders for texture-based materials
 * Rivers now have proper outlining
-* Province border width now exposed
