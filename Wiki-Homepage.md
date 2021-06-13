@@ -24,10 +24,11 @@ I'm mostly using this page to keep track of my todo list and other stuff.
 
 # CHANGELIST
 
-* New art style: Parchment (credit to Isitaris)
+* New art style: Parchment (credit to Isitaris for this addition)
 * Clean up connection generation algorithms
 * Exposed several art generation parameters to custom art styles
 * Slightly reduced province size randomness in default art style
 * Fixed "place at least one" option for map art behaving incorrectly
 * Added more shaders for texture-based materials
 * Rivers now have proper outlining
+* Fixed case where some provinces fail to regenerate properly
